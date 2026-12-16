@@ -1,0 +1,6 @@
+{
+  "name": "InmunoAbbas — Quiz Médico de Inmunología",
+  "description": "Plataforma autónoma de preguntas clínicas y de laboratorio sobre Inmunología Celular y Molecular basada en Abul K. Abbas, con filtros por unidad y tema, estrellas de dominio y repaso de errores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
